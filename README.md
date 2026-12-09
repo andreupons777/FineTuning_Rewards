@@ -1,2 +1,1 @@
 This project fine-tunes a **GPT-2** reward model to score and rank AI responses based on human/instruction preferences using the **Dahoas/synthetic-instruct-gptj-pairwise** dataset to align the LLM. It covers data formatting, sequence filtering and tokenization, parameter-efficient fine-tuning with **LoRA** (**PEFT**), reward training with **TRL** (`RewardTrainer`), and pairwise preference evaluation—built with **Python**, **PyTorch**, **Hugging Face** (`transformers`, `datasets`, `trl`, `peft`), and **Matplotlib**.
-
